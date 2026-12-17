@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="banner.jpg" alt="THE BYTE LAB — Science · Technology · Code" width="100%">
+</p>
+
 <h1 align="center">Giulia Kelly</h1>
 
 <p align="center">
@@ -6,9 +10,9 @@
 </p>
 
 <p align="center">
-  <a href="https://moleculab.pages.dev/#/"><img src="https://img.shields.io/badge/MOLECULAB-live-62e6e0?style=for-the-badge&labelColor=08111f" alt="MOLECULAB live"></a>
-  <a href="https://codequest-thebytelab.pages.dev"><img src="https://img.shields.io/badge/CODE%20QUEST-live-80aaff?style=for-the-badge&labelColor=08111f" alt="CODE QUEST live"></a>
-  <a href="https://instagram.com/thebyte.lab"><img src="https://img.shields.io/badge/@thebyte.lab-Instagram-ff7fa8?style=for-the-badge&logo=instagram&logoColor=white&labelColor=08111f" alt="Instagram @thebyte.lab"></a>
+  <a href="https://moleculab.pages.dev/#/"><img src="https://img.shields.io/badge/MOLECULAB-live-AB55FF?style=for-the-badge&labelColor=0B0914" alt="MOLECULAB live"></a>
+  <a href="https://codequest-thebytelab.pages.dev"><img src="https://img.shields.io/badge/CODE%20QUEST-live-AB55FF?style=for-the-badge&labelColor=0B0914" alt="CODE QUEST live"></a>
+  <a href="https://instagram.com/thebyte.lab"><img src="https://img.shields.io/badge/@thebyte.lab-Instagram-AB55FF?style=for-the-badge&logo=instagram&logoColor=white&labelColor=0B0914" alt="Instagram @thebyte.lab"></a>
 </p>
 
 ---
